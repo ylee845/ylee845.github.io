@@ -44,14 +44,35 @@ redirect_from:
 .home-section { border-top: 1px solid var(--line); padding-top: 2rem !important; }
 .section-lede { max-width: 820px; margin: -.3rem 0 1.6rem; color: var(--text-soft); font-size: 1rem; line-height: 1.6; }
 
-/* ===== Research thrusts ===== */
-.thrusts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; }
-.thrust .num { display: block; margin-bottom: .35rem; color: var(--gt-gold); font-size: 0.97rem; font-weight: 600; }
-.thrust h3 { margin: 0 0 .5rem; color: var(--text); font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
-.thrust p { margin: 0 0 .7rem; color: var(--text-soft); font-size: 0.97rem; line-height: 1.6; }
-.thrust .keys { color: var(--muted); font-size: 0.88rem; }
-.thrust .rep { margin: 0; color: #2e353c; font-size: 0.88rem; line-height: 1.5; }
-.thrust .rep em { color: var(--muted); }
+/* ===== Research: memo flow ===== */
+.memo-flow { display: grid; grid-template-columns: minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,1fr); align-items: stretch; margin-top: .6rem; }
+.memo { position: relative; padding: 1.6rem 1.3rem 1.2rem; border-radius: 3px;
+  box-shadow: 0 1px 1px rgba(0,0,0,.05), 0 10px 20px -12px rgba(0,0,0,.28); transition: transform .2s ease; }
+.memo--1 { background: #fff6cc; transform: rotate(-1.1deg); }
+.memo--2 { background: #e5effb; transform: rotate(.8deg); }
+.memo--3 { background: #e7f4ea; transform: rotate(-.6deg); }
+.memo:hover { transform: rotate(0) translateY(-3px); }
+.memo::before { content: ""; position: absolute; top: -10px; left: 50%; width: 68px; height: 20px;
+  transform: translateX(-50%) rotate(-2deg); background: rgba(255,255,255,.7); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.memo-step { display: block; color: var(--muted); font-size: .72rem; font-weight: 600; letter-spacing: .1em !important; text-transform: uppercase; }
+.memo h3 { margin: .25rem 0 .3rem; color: var(--text); font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.memo-q { margin: 0 0 .75rem; padding-bottom: .65rem; border-bottom: 1px solid rgba(0,0,0,.08); color: var(--text-soft); font-size: .9rem; line-height: 1.45; }
+.memo ul { margin: 0; padding-left: 1.05rem; }
+.memo li { margin: 0 0 .35rem; color: #1f2429; font-size: .9rem; line-height: 1.5; }
+.memo-tag { display: inline-block; margin-left: .2rem; padding: 0 .5rem; border: 1px solid rgba(0,0,0,.08); border-radius: 99px;
+  background: rgba(255,255,255,.75); color: #294e6d; font-size: .72rem; font-weight: 500; white-space: nowrap; }
+.memo-arrow { display: flex; align-items: center; justify-content: center; }
+.memo-arrow svg { width: 50px; height: 40px; overflow: visible; }
+.memo-arrow path { fill: none; stroke: #3b4350; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.memo-next { margin: 1.6rem 0 0; padding: .7rem 1rem; border: 1.5px dashed #c3c9d0; border-radius: 6px;
+  color: var(--text-soft); font-size: .93rem; text-align: center; }
+.memo-next b { color: var(--text); }
+
+.apps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; margin-top: 1.6rem; }
+.app { padding: .9rem 1.1rem; border-top: 3px solid var(--gt-navy); background: #f7f8fa; border-radius: 0 0 6px 6px; }
+.app h4 { margin: 0 0 .25rem; color: var(--text); font-size: 1rem; font-weight: 600; }
+.app p { margin: 0; color: var(--text-soft); font-size: .9rem; line-height: 1.5; }
+.app .with { margin-top: .45rem; color: var(--muted); font-size: .82rem; }
 
 /* ===== Selected publications ===== */
 .sel-pub { margin: 0 0 1rem; }
@@ -65,7 +86,10 @@ redirect_from:
 @media (max-width: 980px) {
   .home-hero { grid-template-columns: minmax(0, 1fr) 190px; gap: 2rem; }
   .hero-photo-wrap { width: 190px; height: 253px; }
-  .thrusts { grid-template-columns: 1fr; gap: 1.6rem; }
+  .memo-flow { grid-template-columns: 1fr; }
+  .memo-arrow { height: 46px; }
+  .memo-arrow svg { transform: rotate(90deg); }
+  .apps { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   .home-hero { grid-template-columns: 1fr; gap: 1.2rem; }
@@ -83,12 +107,12 @@ redirect_from:
       H. Milton Stewart School of Industrial &amp; Systems Engineering · Advisor: <a href="https://isye.gatech.edu/users/jing-li" target="_blank" rel="noopener">Prof. Jing Li</a>
     </p>
 
-    <h2 class="hero-title">Knowledge-Informed AI and ML for Complex Scientific and Physical Systems</h2>
+    <h2 class="hero-title">Knowledge-Informed AI for Autonomous Systems</h2>
 
     <p class="hero-description">
-      In hospitals, farms, and factories, AI must work with scarce labels and conditions that keep changing.
-      My research makes AI reliable in these settings by building scientific and engineering knowledge, such as anatomy and soil&ndash;water&ndash;crop dynamics,
-      into foundation models, generative models, and adaptive world models.
+      As AI advances from monitoring to autonomous decision-making and control, it must understand physical systems
+      and anticipate their responses under changing conditions. I integrate domain knowledge into AI to advance
+      the computational layer of physical AI and autonomous systems.
     </p>
 
     <p class="hero-links">
@@ -107,33 +131,69 @@ redirect_from:
 <section class="l-shell home-section">
   <h2 class="section-title">Research</h2>
   <p class="section-lede">
-    How can AI make trustworthy decisions about the physical world when data are limited and the environment shifts?
-    I approach this question by integrating domain knowledge with modern AI across three connected capabilities.
+    Acting on a physical system requires AI to characterize its current state, interpret its behavior, and anticipate its response to future actions. My research develops knowledge-informed methods for each of these steps.
   </p>
 
-  <div class="thrusts">
-    <div class="thrust">
-      <span class="num">01</span>
-      <h3>Perception from scarce data</h3>
-      <p>Teaching models what clinicians already know about anatomy, so they can segment and detect disease in 3D images from few labeled examples.</p>
-      <p class="keys">Knowledge-informed semi-supervised learning · generative models · foundation models</p>
-      <p class="rep">IEEE T-ASE 2025 · IISE THSE 2026 · Cytotherapy 2026</p>
+  <div class="memo-flow">
+    <div class="memo memo--1">
+      <span class="memo-step">01 &middot; Perceive</span>
+      <h3>System Perception</h3>
+      <p class="memo-q">Characterizing systems from limited observations</p>
+      <ul>
+        <li>Learning from limited annotations <span class="memo-tag">IEEE T-ASE &rsquo;25</span></li>
+        <li>Counterfactual &ldquo;what-if&rdquo; MRI generation <span class="memo-tag">IISE THSE &rsquo;26</span></li>
+      </ul>
     </div>
-    <div class="thrust">
-      <span class="num">02</span>
-      <h3>Reasoning over scientific signals</h3>
-      <p>Using large language models to read soil-moisture sensor data the way an agronomist would, recognizing meaningful patterns and anomalies to support prediction.</p>
-      <p class="keys">LLM-based reasoning · spatiotemporal learning · anomaly detection</p>
-      <p class="rep">Comput. Electron. Agric. (under review) · ACS ES&amp;T Eng. 2026</p>
+
+    <div class="memo-arrow" aria-hidden="true">
+      <svg viewBox="0 0 52 40"><path d="M3 22 C 16 14, 30 28, 46 19"/><path d="M38 12 L47 19 L38 26"/></svg>
     </div>
-    <div class="thrust">
-      <span class="num">03</span>
-      <h3>Decisions under environment shifts</h3>
-      <p>Giving controllers a learned simulator of how a system responds to actions, and letting it adapt to environments it has never seen.</p>
-      <p class="keys">World models · meta-learning · test-time adaptation · model predictive control</p>
-      <p class="rep">IISE Transactions (under review)</p>
+
+    <div class="memo memo--2">
+      <span class="memo-step">02 &middot; Interpret</span>
+      <h3>System Interpretation</h3>
+      <p class="memo-q">Understanding system behavior with foundation models and scientific knowledge</p>
+      <ul>
+        <li>Zero-shot anomaly detection and attribution in sensor time series <span class="memo-tag">SPADE</span></li>
+        <li>Foundation model cascades for manufacturing quality monitoring <span class="memo-tag">Cytotherapy &rsquo;26</span></li>
+      </ul>
+    </div>
+
+    <div class="memo-arrow" aria-hidden="true">
+      <svg viewBox="0 0 52 40"><path d="M3 18 C 18 26, 30 12, 46 20"/><path d="M38 13 L47 20 L38 27"/></svg>
+    </div>
+
+    <div class="memo memo--3">
+      <span class="memo-step">03 &middot; Predict &amp; Control</span>
+      <h3>System Prediction &amp; Control</h3>
+      <p class="memo-q">Adaptive world models for decision-making under changing conditions</p>
+      <ul>
+        <li>Knowledge-informed world model adaptation</li>
+        <li>Predictive control under environmental shifts <span class="memo-tag">KIWIC</span></li>
+      </ul>
     </div>
   </div>
+
+  <p class="memo-next"><b>Future direction:</b> autonomous world model development &mdash; knowledge-informed data acquisition, mechanism discovery, and world model design.</p>
+
+  <div class="apps">
+    <div class="app">
+      <h4>Healthcare</h4>
+      <p>Dental CBCT diagnosis &middot; brain tumor MRI</p>
+      <p class="with">University of Pennsylvania &middot; Mayo Clinic</p>
+    </div>
+    <div class="app">
+      <h4>Agriculture</h4>
+      <p>Soil-moisture sensing &middot; irrigation control</p>
+      <p class="with">University of Nebraska&ndash;Lincoln</p>
+    </div>
+    <div class="app">
+      <h4>Manufacturing</h4>
+      <p>Cell therapy quality monitoring &middot; PCB production</p>
+      <p class="with">SK hynix &middot; Georgia Tech cell therapy researchers</p>
+    </div>
+  </div>
+
   <p style="margin:1.6rem 0 0;"><a class="more-link" href="/research/">More about my research &rarr;</a></p>
 </section>
 

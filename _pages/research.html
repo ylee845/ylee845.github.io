@@ -46,15 +46,10 @@ classes: wide
 <div class="l-shell">
   <h1 class="section-title">Research</h1>
   <p class="r-lede">
-    I develop <strong>knowledge-informed machine learning</strong> for complex scientific and physical systems.
-    In medicine, agriculture, and manufacturing, labeled data are expensive, every patient, field, or production line differs, and wrong decisions are costly.
-    Instead of asking AI to learn everything from data, I design models that start from what domain experts already know and use data to learn the rest.
+    I develop <strong>knowledge-informed AI methodologies</strong> for physical AI and autonomous systems.
+    Learning from data alone is often insufficient when observations are limited and system interdependencies are complex;
+    my work integrates scientific and engineering knowledge so that AI can perceive, interpret, predict, and control real-world systems.
   </p>
-  <ul class="r-approach">
-    <li><b>Knowledge as a prior.</b> Anatomy, soil&ndash;water&ndash;crop dynamics, and process structure are built into model architectures, training objectives, and initialization.</li>
-    <li><b>Modern AI as the engine.</b> Foundation models, LLMs, generative models, and world models provide flexible capacity.</li>
-    <li><b>Decisions as the goal.</b> Models are evaluated by the quality of the diagnoses and control actions they enable.</li>
-  </ul>
 </div>
 
 <div class="l-shell r-section">
@@ -63,17 +58,15 @@ classes: wide
   <section class="r-thrust">
     <div class="r-side">
       <span class="num">01</span>
-      <h3>Perception from scarce data</h3>
-      <p class="keys">Semi-supervised learning · generative models · foundation models · 3D medical imaging</p>
+      <h3>Perception from limited observations</h3>
+      <p class="keys">Semi-supervised learning · diffusion models · 3D medical imaging</p>
     </div>
     <div class="r-body">
-      <p>A clinician can spot a lesion on a 3D scan because they know where teeth, bone, and nerves should be. I give AI that same anatomical understanding so it can learn from a small number of expert-labeled scans.</p>
-      <p>This includes anatomy-informed semi-supervised segmentation and lesion detection in dental cone-beam CT, anatomy-normalized radiomics for differential diagnosis, anatomy-informed pseudo-healthy reconstruction of brain MRI, and foundation-model cascades for zero-shot microscopy analysis. Two of these methods are the subject of U.S. provisional patent applications.</p>
+      <p>Clinicians know where lesions tend to appear and what healthy anatomy looks like. I turn that knowledge into guidance for models that learn from only a few labeled scans, or generate what was never observed.</p>
       <ul class="r-papers">
         <li>Oral-anatomical knowledge-informed semi-supervised learning for 3D dental CBCT segmentation and lesion detection, <em>IEEE T-ASE</em>, 2025</li>
         <li>Dentin-normalized CBCT radiomics for differentiating granulomas and radicular cysts, <em>J. Endodontics</em>, in press, 2026</li>
         <li>BrainNormalizer: anatomy-informed pseudo-healthy brain reconstruction, <em>IISE Trans. Healthcare Sys. Eng.</em>, 2026</li>
-        <li>Foundation model cascades for zero-shot microscopy image analysis, <em>Cytotherapy</em>, 2026</li>
       </ul>
     </div>
   </section>
@@ -81,14 +74,14 @@ classes: wide
   <section class="r-thrust">
     <div class="r-side">
       <span class="num">02</span>
-      <h3>Reasoning over scientific signals</h3>
-      <p class="keys">LLMs · spatiotemporal learning · anomaly detection</p>
+      <h3>Interpretation of system behavior</h3>
+      <p class="keys">LLMs · foundation models · zero-shot anomaly detection · time series &amp; microscopy</p>
     </div>
     <div class="r-body">
-      <p>Soil sensors produce streams of numbers that only an expert can interpret. I build models that read these signals like an agronomist, recognizing what is happening in the soil and what it means for the crop.</p>
-      <p>This includes LLM-based frameworks for soil-moisture pattern recognition and anomaly detection, spatiotemporal learning of depth-specific soil-moisture trajectories for cross-year yield prediction, and lightweight anomaly detection for on-site nutrient management.</p>
+      <p>Is an odd sensor reading a fault or real physics? I use LLMs and vision foundation models, guided by scientific and process knowledge, to detect and explain anomalies without task-specific training.</p>
       <ul class="r-papers">
         <li>SPADE: an LLM framework for soil-moisture pattern recognition and anomaly detection, <em>Computers and Electronics in Agriculture</em>, under review</li>
+        <li>Foundation model cascades for zero-shot microscopy image analysis in cell therapy manufacturing, <em>Cytotherapy</em>, 2026</li>
         <li>Lightweight anomaly detection for sustainable nutrient management, <em>ACS ES&amp;T Engineering</em>, 2026</li>
       </ul>
     </div>
@@ -97,12 +90,11 @@ classes: wide
   <section class="r-thrust">
     <div class="r-side">
       <span class="num">03</span>
-      <h3>Decisions under environment shifts</h3>
+      <h3>Prediction and control under environmental shifts</h3>
       <p class="keys">World models · meta-learning · test-time adaptation · model predictive control</p>
     </div>
     <div class="r-body">
-      <p>Before irrigating, a good farmer imagines how the crop will respond. A world model plays that role for an AI controller. My work lets it adapt to a new farm by reading a description of its soil and climate and then refining itself from a few sensor readings.</p>
-      <p>An action-conditioned world model learns shared soil&ndash;water&ndash;crop dynamics, and a lightweight adapter captures what is specific to each environment. An LLM encodes environmental knowledge, a hypernetwork turns it into the adapter&rsquo;s initialization, meta-learning with factual and counterfactual irrigation responses trains the adaptation, and test-time adaptation refines it from sparse observations before model predictive control. Theory characterizes the role of prior knowledge under partial identifiability and bounds decision regret by prediction error.</p>
+      <p>A world model of soil&ndash;water&ndash;crop dynamics that adapts to a new farm from a description of its soil and climate, before local data arrive, to support predictive irrigation control.</p>
       <ul class="r-papers">
         <li>Knowledge-informed world model adaptation for predictive irrigation control under environmental shifts, <em>IISE Transactions</em>, under review</li>
       </ul>
@@ -115,33 +107,34 @@ classes: wide
   <div class="r-apps">
     <div>
       <h3>Precision diagnosis</h3>
-      <p>Lesion segmentation, differential diagnosis, and treatment-outcome prediction from 3D dental CBCT, and pseudo-healthy reconstruction of brain MRI, developed with clinical collaborators.</p>
+      <p>Dental CBCT diagnosis and prognosis; brain tumor MRI.</p>
     </div>
     <div>
       <h3>Sustainable agriculture</h3>
-      <p>Soil-moisture interpretation, yield prediction, nutrient management, and irrigation control that adapts to new soils and climates.</p>
+      <p>Soil-moisture monitoring, yield prediction, irrigation control.</p>
     </div>
     <div>
       <h3>Intelligent manufacturing</h3>
-      <p>Automated quality assessment of cell-therapy manufacturing from microscopy, and discovery of fault-introducing tool groups in printed circuit board production.</p>
+      <p>Cell therapy quality monitoring; PCB fault diagnosis.</p>
     </div>
   </div>
 </div>
 
 <div class="l-shell r-section">
   <h2 class="section-title">Future Directions</h2>
+  <p class="r-lede">Toward AI that acquires and uses knowledge on its own.</p>
   <div class="r-future">
     <div>
-      <h3>From simulation to the field</h3>
-      <p>Validating adaptive world models on working farms, with remote sensing and plant-based measurements to keep adaptation reliable under sparse observations.</p>
+      <h3>Knowledge-informed active perception</h3>
+      <p>Deciding what to measure, with which sensors, and where.</p>
     </div>
     <div>
-      <h3>Scientific world models across systems</h3>
-      <p>Extending knowledge-conditioned adaptation across crops, sites, and other physical systems so one model can quickly specialize to many environments.</p>
+      <h3>Knowledge-informed mechanism discovery</h3>
+      <p>Finding mechanisms that existing science misses.</p>
     </div>
     <div>
-      <h3>AI for clinical decisions</h3>
-      <p>Moving from detecting disease to predicting treatment outcomes from 3D imaging to support clinical decision-making.</p>
+      <h3>Knowledge-informed world model design</h3>
+      <p>Choosing what to model and what to learn from data.</p>
     </div>
   </div>
 </div>
@@ -152,10 +145,11 @@ classes: wide
     <div>
       <h3>Collaborators</h3>
       <ul>
-        <li>Endodontists and oral radiologists (dental CBCT diagnosis and prognosis)</li>
-        <li>Agricultural and biological systems engineers, University of Nebraska&ndash;Lincoln</li>
-        <li>Civil &amp; environmental engineers, Georgia Tech</li>
-        <li>Cell-therapy manufacturing researchers, Georgia Tech</li>
+        <li><b>University of Pennsylvania</b>: dentistry</li>
+        <li><b>Mayo Clinic</b></li>
+        <li><b>University of Nebraska&ndash;Lincoln</b>: crop science</li>
+        <li><b>SK hynix</b>: semiconductor manufacturing</li>
+        <li><b>Georgia Tech</b>: environmental engineering; cell therapy manufacturing</li>
       </ul>
     </div>
     <div>

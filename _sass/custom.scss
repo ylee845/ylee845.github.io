@@ -1,5 +1,5 @@
 /* ===== Unified site typography & layout ===== */
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
 
 :root {
   --bg: #ffffff;
@@ -20,7 +20,7 @@ body {
   padding-top: 54px;
   background: var(--bg) !important;
   color: var(--text) !important;
-  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
                Helvetica, Arial, sans-serif !important;
   font-size: 16px;
   font-weight: 400;
@@ -31,7 +31,7 @@ body {
 
 body, .page, .page__inner-wrap, .page__content, .page__content *,
 .masthead, .masthead *, .site-title {
-  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
                Helvetica, Arial, sans-serif !important;
 }
 
@@ -198,8 +198,8 @@ button[aria-label*="Theme"], button[title*="Theme"] {
   color: #6d5f2a;
 }
 
-/* ===== Typography: serif headings (Option C) ===== */
-:root { --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif; }
+/* ===== Typography: headings share the body sans (Inter) ===== */
+:root { --serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
 
 .page__content .section-title,
 .page__content .hero-name,
@@ -218,4 +218,4 @@ button[aria-label*="Theme"], button[title*="Theme"] {
 }
 
 .page__content .hero-name,
-.page__content .section-title { letter-spacing: -0.01em !important; }
+.page__content .section-title { letter-spacing: -0.02em !important; }
