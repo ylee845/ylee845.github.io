@@ -45,26 +45,18 @@ redirect_from:
 .section-lede { max-width: 820px; margin: -.3rem 0 1.6rem; color: var(--text-soft); font-size: 1rem; line-height: 1.6; }
 
 /* ===== Research: memo flow ===== */
-.memo-flow { display: grid; grid-template-columns: minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,1fr); align-items: stretch; margin-top: .6rem; }
-.memo { position: relative; padding: 1.6rem 1.3rem 1.2rem; border-radius: 3px;
-  box-shadow: 0 1px 1px rgba(0,0,0,.05), 0 10px 20px -12px rgba(0,0,0,.28); transition: transform .2s ease; }
-.memo--1 { background: #fff6cc; transform: rotate(-1.1deg); }
-.memo--2 { background: #e5effb; transform: rotate(.8deg); }
-.memo--3 { background: #e7f4ea; transform: rotate(-.6deg); }
-.memo:hover { transform: rotate(0) translateY(-3px); }
-.memo::before { content: ""; position: absolute; top: -10px; left: 50%; width: 68px; height: 20px;
-  transform: translateX(-50%) rotate(-2deg); background: rgba(255,255,255,.7); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.memo-flow { display: grid; grid-template-columns: minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr); align-items: stretch; margin-top: .6rem; }
+.memo { padding: .2rem 0 0; }
 .memo-step { display: block; color: var(--muted); font-size: .72rem; font-weight: 600; letter-spacing: .1em !important; text-transform: uppercase; }
 .memo h3 { margin: .25rem 0 .3rem; color: var(--text); font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
 .memo-q { margin: 0 0 .75rem; padding-bottom: .65rem; border-bottom: 1px solid rgba(0,0,0,.08); color: var(--text-soft); font-size: .9rem; line-height: 1.45; }
 .memo ul { margin: 0; padding-left: 1.05rem; }
 .memo li { margin: 0 0 .35rem; color: #1f2429; font-size: .9rem; line-height: 1.5; }
-.memo-tag { display: inline-block; margin-left: .2rem; padding: 0 .5rem; border: 1px solid rgba(0,0,0,.08); border-radius: 99px;
-  background: rgba(255,255,255,.75); color: #294e6d; font-size: .72rem; font-weight: 500; white-space: nowrap; }
+.memo-tag { margin-left: .25rem; color: var(--muted); font-size: .8rem; white-space: nowrap; }
 .memo-arrow { display: flex; align-items: center; justify-content: center; }
-.memo-arrow svg { width: 50px; height: 40px; overflow: visible; }
-.memo-arrow path { fill: none; stroke: #3b4350; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.memo-next { margin: 1.6rem 0 0; padding: .7rem 1rem; border: 1.5px dashed #c3c9d0; border-radius: 6px;
+.memo-arrow svg { width: 22px; height: 22px; }
+.memo-arrow path { fill: none; stroke: #9aa4ae; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.memo-next { margin: 1.2rem 0 0; padding: .7rem 1rem; background: #f4f6f8; border-radius: 4px;
   color: var(--text-soft); font-size: .93rem; text-align: center; }
 .memo-next b { color: var(--text); }
 
@@ -87,7 +79,7 @@ redirect_from:
   .home-hero { grid-template-columns: minmax(0, 1fr) 190px; gap: 2rem; }
   .hero-photo-wrap { width: 190px; height: 253px; }
   .memo-flow { grid-template-columns: 1fr; }
-  .memo-arrow { height: 46px; }
+  .memo-arrow { height: 34px; }
   .memo-arrow svg { transform: rotate(90deg); }
   .apps { grid-template-columns: 1fr; }
 }
@@ -107,12 +99,12 @@ redirect_from:
       H. Milton Stewart School of Industrial &amp; Systems Engineering · Advisor: <a href="https://isye.gatech.edu/users/jing-li" target="_blank" rel="noopener">Prof. Jing Li</a>
     </p>
 
-    <h2 class="hero-title">Knowledge-Informed AI for Autonomous Systems</h2>
+    <h2 class="hero-title">Knowledge-Informed AI and ML for Complex Scientific and Physical Systems</h2>
 
     <p class="hero-description">
-      As AI advances from monitoring to autonomous decision-making and control, it must understand physical systems
-      and anticipate their responses under changing conditions. I integrate domain knowledge into AI to advance
-      the computational layer of physical AI and autonomous systems.
+      To operate in physical systems, AI must perceive their state, understand their behavior, and make decisions
+      as conditions change, often from limited observations. My research develops knowledge-informed AI for these
+      capabilities, with applications in healthcare, agriculture, and manufacturing.
     </p>
 
     <p class="hero-links">
@@ -146,7 +138,7 @@ redirect_from:
     </div>
 
     <div class="memo-arrow" aria-hidden="true">
-      <svg viewBox="0 0 52 40"><path d="M3 22 C 16 14, 30 28, 46 19"/><path d="M38 12 L47 19 L38 26"/></svg>
+      <svg viewBox="0 0 22 22"><path d="M3 11 H18"/><path d="M13 6 L18 11 L13 16"/></svg>
     </div>
 
     <div class="memo memo--2">
@@ -160,7 +152,7 @@ redirect_from:
     </div>
 
     <div class="memo-arrow" aria-hidden="true">
-      <svg viewBox="0 0 52 40"><path d="M3 18 C 18 26, 30 12, 46 20"/><path d="M38 13 L47 20 L38 27"/></svg>
+      <svg viewBox="0 0 22 22"><path d="M3 11 H18"/><path d="M13 6 L18 11 L13 16"/></svg>
     </div>
 
     <div class="memo memo--3">
@@ -173,8 +165,6 @@ redirect_from:
       </ul>
     </div>
   </div>
-
-  <p class="memo-next"><b>Future direction:</b> autonomous world model development &mdash; knowledge-informed data acquisition, mechanism discovery, and world model design.</p>
 
   <div class="apps">
     <div class="app">
